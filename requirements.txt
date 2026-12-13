@@ -1,0 +1,3 @@
+telethon>=1.36
+pytgcalls>=2.3.3
+numpy>=1.26
