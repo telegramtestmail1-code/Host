@@ -31,7 +31,7 @@ log = logging.getLogger("hosting-bot")
 # -------- Config --------
 BOT_TOKEN = os.environ["HOST_BOT_TOKEN"]
 BOT_API_ID = 31157048
-BOT_API_HASH = ed0fea589fd64fe5985a373cb4ad9d84
+BOT_API_HASH = "ed0fea589fd64fe5985a373cb4ad9d84"
 BASE_DIR = Path(os.environ.get("HOST_BASE_DIR", "./hosted_instances")).resolve()
 DB_PATH = BASE_DIR / "hosting.db"
 USERBOT_SCRIPT = Path(os.environ.get("USERBOT_SCRIPT", "./Delta_userbot_heartbeat_updated.py")).resolve()
