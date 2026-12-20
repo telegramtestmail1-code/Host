@@ -1,1 +1,1 @@
-worker: python host_fixed.py
+worker: python host_fixed_updated.py
